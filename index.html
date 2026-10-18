@@ -1,138 +1,37 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Rasmus Gaming</title>
-
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0b0b16;
-      color: white;
-      text-align: center;
-    }
-
-    header {
-      padding: 60px 20px;
-      background: linear-gradient(135deg, #17173a, #3b146b);
-    }
-
-    h1 {
-      font-size: 50px;
-      margin: 0;
-      color: #8f7cff;
-      text-shadow: 0 0 20px #6c5ce7;
-    }
-
-    header p {
-      font-size: 20px;
-      color: #ddd;
-    }
-
-    .button {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 14px 28px;
-      background: #6c5ce7;
-      color: white;
-      text-decoration: none;
-      border-radius: 12px;
-      font-weight: bold;
-      box-shadow: 0 0 15px #6c5ce7;
-    }
-
-    .button:hover {
-      background: #8f7cff;
-      transform: scale(1.05);
-    }
-
-    section {
-      padding: 40px 20px;
-    }
-
-    h2 {
-      font-size: 32px;
-      color: #8f7cff;
-    }
-
-    .games {
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .game {
-      width: 220px;
-      padding: 25px;
-      background: #171727;
-      border-radius: 18px;
-      box-shadow: 0 0 15px #15152a;
-      transition: 0.2s;
-    }
-
-    .game:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 0 25px #6c5ce7;
-    }
-
-    .game h3 {
-      color: #a99fff;
-    }
-
-    footer {
-      padding: 25px;
-      background: #08080f;
-      color: #888;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b16">
+<meta name="description" content="Rasmus Gaming — games, adventures and good vibes.">
+<title>Rasmus Gaming | Game On</title>
+<style>
+:root{color-scheme:dark;--bg:#080b16;--panel:#12182b;--text:#f5f6ff;--muted:#aab3cd;--purple:#a194ff;--cyan:#65e6e0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% -10%,#30245d 0,var(--bg) 58%);color:var(--text);line-height:1.6}
+a{color:inherit}.nav{width:min(1080px,calc(100% - 36px));margin:auto;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{text-decoration:none;font-weight:900;letter-spacing:.04em}.brand span{color:var(--purple)}.navlinks{display:flex;gap:22px}.navlinks a{color:var(--muted);text-decoration:none}.navlinks a:hover{color:white}
+.hero{min-height:450px;padding:70px 20px 82px;display:grid;place-items:center;text-align:center}.inner{max-width:780px}.pill{display:inline-block;padding:6px 13px;border:1px solid #554b8d;background:#191638;border-radius:99px;color:#ddd6ff;font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+h1{font-size:clamp(2.7rem,8vw,5.4rem);line-height:1.03;letter-spacing:-.055em;margin:22px 0 14px}h1 span{color:var(--purple);text-shadow:0 0 30px #8c7bff55}.hero p{color:var(--muted);font-size:1.15rem;max-width:580px;margin:0 auto 26px}
+.btn{display:inline-block;padding:13px 21px;border-radius:12px;background:linear-gradient(110deg,#8270f2,#b0a2ff);color:#0b0c18;font-weight:850;text-decoration:none;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 26px #8270f233}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #8270f255}.btn.alt{background:transparent;color:white;border:1px solid #424866;box-shadow:none;margin-left:8px}
+main section{width:min(1050px,calc(100% - 36px));margin:auto;padding:48px 0}.kicker{color:var(--cyan);font-size:.8rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}h2{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;letter-spacing:-.03em;margin:8px 0}.intro{color:var(--muted);margin:8px 0 25px}
+.games{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.game{min-height:230px;padding:22px 18px;background:linear-gradient(155deg,#19213a,#101526);border:1px solid #2b3452;border-radius:18px;display:flex;flex-direction:column;align-items:flex-start;transition:transform .2s,border-color .2s}.game:hover{transform:translateY(-5px);border-color:#9181ff}.gameicon{width:52px;height:52px;display:grid;place-items:center;border-radius:15px;background:#29244d;font-size:1.7rem;margin-bottom:14px}.game h3{margin:0 0 5px;font-size:1.15rem}.game p{margin:0 0 17px;color:var(--muted);font-size:.92rem}.game a{margin-top:auto;color:var(--cyan);font-size:.9rem;font-weight:750;text-decoration:none}.game a:hover{text-decoration:underline}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;padding:clamp(22px,5vw,38px);border:1px solid #2b3452;border-radius:22px;background:linear-gradient(120deg,#171d34,#101426)}.about p{color:var(--muted)}.facts{display:grid;gap:12px}.fact{padding:12px 14px;background:#0c1120;border-radius:12px}.fact b{color:var(--cyan);margin-right:8px}.cta{text-align:center;border:1px solid #38315f;border-radius:22px;padding:34px 20px;background:radial-gradient(ellipse at top,#302665,#12162a 75%)}.cta p{color:var(--muted);max-width:500px;margin:10px auto 22px}
+footer{margin-top:28px;padding:24px 18px;text-align:center;border-top:1px solid #202640;color:#8992ad;font-size:.9rem}
+a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+@media(max-width:800px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.nav{min-height:65px}.navlinks{gap:12px}.navlinks a{font-size:.9rem}.brand{font-size:.9rem}.hero{min-height:390px;padding-top:50px}.games{grid-template-columns:1fr}.game{min-height:180px}.about{grid-template-columns:1fr}.btn.alt{margin:10px 0 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
 </head>
-
 <body>
-
-  <header>
-    <h1>🎮 RASMUS GAMING</h1>
-    <p>Welcome to my gaming world!</p>
-    <a class="button" href="#games">See My Games</a>
-  </header>
-
-  <section id="games">
-    <h2>🔥 My Games</h2>
-
-    <div class="games">
-
-      <div class="game">
-        <h3>Fortnite</h3>
-        <p>Battle Royale, Zero Build and more!</p>
-      </div>
-
-      <div class="game">
-        <h3>Roblox</h3>
-        <p>Grinding, PvP and tons of different games.</p>
-      </div>
-
-      <div class="game">
-        <h3>Minecraft</h3>
-        <p>Building, exploring and surviving.</p>
-      </div>
-
-      <div class="game">
-        <h3>VR 🎧</h3>
-        <p>Playing games in virtual reality!</p>
-      </div>
-
-    </div>
-  </section>
-
-  <section>
-    <h2>⭐ About Me</h2>
-    <p>I love gaming and trying out new games.</p>
-    <p>Welcome to my website! 🚀</p>
-  </section>
-
-  <footer>
-    © 2026 Rasmus Gaming
-  </footer>
-
-</body>
-</html>
+<nav class="nav" aria-label="Main navigation"><a class="brand" href="#top">🎮 RASMUS<span> GAMING</span></a><div class="navlinks"><a href="#games">Games</a><a href="#about">About</a></div></nav>
+<header class="hero" id="top"><div class="inner"><span class="pill">Welcome to my world</span><h1>READY.<br><span>PLAYER RASMUS.</span></h1><p>Gaming, adventures and good vibes. Pick a game and let the fun begin!</p><a class="btn" href="#games">Explore my games ↘</a><a class="btn alt" href="#about">About this site</a></div></header>
+<main>
+<section id="games"><div class="kicker">Choose your next adventure</div><h2>My gaming universe</h2><p class="intro">Four favourites. Endless ways to play.</p><div class="games">
+<article class="game"><div class="gameicon" aria-hidden="true">🪂</div><h3>Fortnite</h3><p>Battle Royale, Zero Build and more action.</p><a href="https://www.fortnite.com/" target="_blank" rel="noopener noreferrer">Explore Fortnite ↗</a></article>
+<article class="game"><div class="gameicon" aria-hidden="true">🧱</div><h3>Roblox</h3><p>Discover new worlds, challenges and experiences.</p><a href="https://www.roblox.com/" target="_blank" rel="noopener noreferrer">Explore Roblox ↗</a></article>
+<article class="game"><div class="gameicon" aria-hidden="true">⛏️</div><h3>Minecraft</h3><p>Build, explore and survive one block at a time.</p><a href="https://www.minecraft.net/" target="_blank" rel="noopener noreferrer">Explore Minecraft ↗</a></article>
+<article class="game"><div class="gameicon" aria-hidden="true">🥽</div><h3>VR Gaming</h3><p>Step into virtual worlds and play in a new way.</p><a href="https://www.meta.com/quest/" target="_blank" rel="noopener noreferrer">Explore VR ↗</a></article>
+</div></section>
+<section id="about"><div class="about"><div><div class="kicker">A little about this place</div><h2>Welcome to Rasmus Gaming.</h2><p>This is my corner of the internet for gaming and discovering new adventures. More ideas and updates can come later!</p></div><div class="facts"><div class="fact"><b>✦</b> Games and adventures</div><div class="fact"><b>✦</b> Dark neon-inspired style</div><div class="fact"><b>✦</b> Works on phones and computers</div></div></div></section>
+<section><div class="cta"><h2>Game on. 🚀</h2><p>Thanks for stopping by. Have fun exploring, and check back for future updates!</p><a class="btn" href="#top">Back to the top ↑</a></div></section>
+</main><footer>© 2026 Rasmus Gaming · Built for fun 🎮</footer>
+</body></html>
